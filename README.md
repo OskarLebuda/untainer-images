@@ -9,5 +9,6 @@ Each image's README lists its packages and their licenses, its license texts are
 release of its tag, not committed, so that the repository stays small.
 
 - [`hello/`](hello/README.md)
+- [`node-24-alpine/`](node-24-alpine/README.md)
 
 `tools/publish-test-image.ts` in the untainer repository writes this repository's content.

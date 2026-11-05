@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "name": "node",
+  "arch": "aarch64",
+  "layers": [
+    {
+      "digest": "sha256:35fb96518a9226763addccd308972b9bd0db4c9d82a838bf07b057da38685189",
+      "role": "app",
+      "size": 169230336,
+      "boot": {
+        "partSize": 4194304,
+        "parts": [
+          {
+            "hash": "50cff4e71df236f27c719c857b5c3509c899cd282579dc1eaf04f0aa00b9892a",
+            "size": 4142034
+          },
+          {
+            "hash": "746dfbebb220034f78a1003f76a703d5f852add91542ed0c6b51715551457651",
+            "size": 4144523
+          },
+          {
+            "hash": "e28958ccc945944559ebd6a9e4326b74adb7556a5b913e632fb9a019f6b5807a",
+            "size": 4146074
+          },
+          {
+            "hash": "6e3894cb5259a4c7b686ea48927daa15dfd25f297ae70540a1138ce1ac64e98c",
+            "size": 4141260
+          },
+          {
+            "hash": "f95ecb736f86a76fa5639184683a0b5cdf2ae6fde8b6a28611d5f6ae39b255ab",
+            "size": 2619974
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "entrypoint": [
+      "docker-entrypoint.sh"
+    ],
+    "cmd": [
+      "node"
+    ],
+    "env": {
+      "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "NODE_VERSION": "24.23.0",
+      "YARN_VERSION": "1.22.22"
+    },
+    "workdir": "/",
+    "user": "0:0",
+    "ports": [],
+    "volumes": []
+  },
+  "annotations": {},
+  "tag": "24-alpine",
+  "source": {
+    "type": "oci",
+    "ref": "docker.io/library/node:24-alpine",
+    "digest": "sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c",
+    "layers": [
+      "sha256:3d971ddbca237031066ab6609a11ae2e9e5b109da24d5c5d94d2e584dd94bd54",
+      "sha256:5f6349165bbee5aaaa606d9ceebc5897705868024bad40cae73a139290f40715",
+      "sha256:15a5087ad178f3b44b786aeb265768f417e408e4cac326d7119cde0f12a393e3",
+      "sha256:d1fa15794cf5e3dece1c4117cd0847a4000b02dc3996b78d25a8d8ca321369c0"
+    ]
+  },
+  "profile": {
+    "probe": "http:3000/",
+    "memoryMiB": 96
+  }
+}
