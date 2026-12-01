@@ -1,4 +1,4 @@
-License texts of the Alpine packages in the images of this repository.
+License texts of the Alpine packages in hello.
 
 ==============================================================================
 busybox-static 1.37.0-r32, busybox-extras 1.37.0-r32

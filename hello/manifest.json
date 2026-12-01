@@ -4,9 +4,18 @@
   "arch": "aarch64",
   "layers": [
     {
-      "digest": "sha256:5ef55c661f82b5fd0bec5881e566b881a64f3b0c87ae9f23e22e579364e86081",
+      "digest": "sha256:78fc67baa8446dd6fb9d37ac03d7eed962e72440fe9969ac9b35b5447ae913f6",
       "role": "app",
-      "size": 2060288
+      "size": 1949696,
+      "boot": {
+        "partSize": 4194304,
+        "parts": [
+          {
+            "hash": "5e326cd25d15c4ebbc755a5020ea3417d50def6af7627e00f2134e825f23993e",
+            "size": 461421
+          }
+        ]
+      }
     }
   ],
   "config": {
