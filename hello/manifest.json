@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "hello",
+  "arch": "aarch64",
+  "layers": [
+    {
+      "digest": "sha256:5ef55c661f82b5fd0bec5881e566b881a64f3b0c87ae9f23e22e579364e86081",
+      "role": "app",
+      "size": 2060288
+    }
+  ],
+  "config": {
+    "entrypoint": [],
+    "cmd": [
+      "/bin/httpd",
+      "-f",
+      "-v",
+      "-p",
+      "8080",
+      "-h",
+      "/www"
+    ],
+    "env": {
+      "PATH": "/usr/sbin:/usr/bin:/sbin:/bin"
+    },
+    "workdir": "/www",
+    "user": "0:0",
+    "ports": [
+      8080
+    ],
+    "volumes": []
+  },
+  "annotations": {},
+  "source": {
+    "type": "test",
+    "ref": "hello"
+  },
+  "profile": {
+    "probe": "http:8080/",
+    "memoryMiB": 64
+  }
+}
