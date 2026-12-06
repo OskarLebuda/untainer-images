@@ -6,7 +6,8 @@ fixtures, not products, and are replaced when the recipe changes. Pin a tag; `ma
 
 **Published tags are immutable.** A tag (`<image>-<first 12 of its layer digest>`) is never moved
 and never deleted, with its release, so that every reference pinned to it keeps working. A new
-version of an image is a new tag.
+version of an image is a new tag. The one exception: on 2026-12-06 the three tags were moved
+once, to commits rewritten for their author address, with the same files.
 
 Each image's README lists its packages and their licenses, its license texts are next to it
 (`LICENSES.txt`), and the corresponding source of its GPL and LGPL code is attached to the GitHub
